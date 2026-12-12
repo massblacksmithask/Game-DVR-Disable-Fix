@@ -10,32 +10,21 @@ Fix **disable game dvr fix fps drops** on Windows 10/11. Built for PC gamers —
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Game DVR Disable Fix** for Windows.
-
-<p align="center">
-  <a href="https://gamedvrfix.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-Game%20DVR%20Disable%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Game DVR Disable Fix">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Game DVR Disable Fix** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[gamedvrfix.nexustool.fun](https://gamedvrfix.nexustool.fun/)** |
-| **Full URL** | `https://gamedvrfix.nexustool.fun/` |
+| **Direct link** | **[Install](https://sxxohyvmpml.praldexon.top/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — gamedvrfix.nexustool.fun](https://gamedvrfix.nexustool.fun/)** (link above)
+1. Open **[Install](https://sxxohyvmpml.praldexon.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://gamedvrfix.nexustool.fun/"><strong>⬇ Download Game DVR Disable Fix now</strong></a></p>
-
----
 
 ## About
 
